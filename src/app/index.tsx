@@ -38,7 +38,7 @@ export default function HomeScreen() {
         source={{uri: respDaApi?.image}}
         style={styles.styleImage}
       />
-      <Text style={styles.nome}>{respDaApi?.name}</Text>
+      <Text style={styles.nome}>{respDaApi?.name}</Text> //na API da raça por cachorro, trocar por "value"
       <Text style={styles.info}>Status: {respDaApi?.status}</Text>
       <Text style={styles.info}>Espécie: {respDaApi?.species}</Text>
 

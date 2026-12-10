@@ -4,10 +4,14 @@ import { Button, Image, StyleSheet, Text, TextInput, View } from "react-native";
 
 
 export default function HomeScreen() {
+  //versão SDK nova
   const [value, setValue] = useState<string>("") // string: informa que o campo de texto receberá textos. "": começa vazio, em vez de null.
   const [respDaApi, setRespDaApi] = useState<any>({}) // any:permite que a resposta da API tenha propriedades como image, name, status e species
   const [error, setError] = useState(false)
-
+  //versão SDK antiga
+  const [value, setValue] = useState(null) 
+  const [respDaApi, setRespDaApi] = useState({})
+  const [error, setError] = useState(false)
 
   const chamaApi = async () => {
     await axios.get(`https://rickandmortyapi.com/api/character/${value}`).then((resp) => {
@@ -15,6 +19,7 @@ export default function HomeScreen() {
         setRespDaApi(resp.data)
     }).catch((err) => {
       if(err) {
+        alert("Deu erro") //se quiser colocar o alert
         setRespDaApi({})
         setError(true)
       }

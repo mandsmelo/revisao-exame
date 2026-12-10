@@ -1,8 +1,4 @@
-# Passo a passo
-
-Procurar "react  native"
-
-## Get started
+## Passo a passo
 
 1. Install:
 

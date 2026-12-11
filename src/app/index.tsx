@@ -104,5 +104,5 @@ const styles = StyleSheet.create({
 //caso não seja solicitado um campo de busca para algo, apenas um botão, não precisa do value;
 //exemplo: API: https://api.adviceslip.com/advice - pra chamar seria: axios.get(`https://api.adviceslip.com/advice`)
 // e no texto pra exibir: <Text style={styles.info}>{respDaApi?.slip?.advice}</Text>  --> obs: olhe a documentação
-// caso consuma imagem aleatoria puxe assim: source={{uri: respDaApi?.[0]?.url}}
+// caso consuma imagem aleatoria puxe assim: source={{uri: respDaApi?.[0]?.url}} --> por raça gatos: axios.get(`https://api.thecatapi.com/v1/images/search?breed_ids=${value}`)
 //api do pokémon, as imagens estão no sprite, para puxar: respDaApi?.sprites?.front_default

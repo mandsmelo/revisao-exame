@@ -100,3 +100,7 @@ const styles = StyleSheet.create({
 })
 
 //altere o layout.tsx
+
+//caso não seja solicitado um campo de busca para algo, apenas um botão, não precisa do value;
+//exemplo: API: https://api.adviceslip.com/advice - pra chamar seria: axios.get(`https://api.adviceslip.com/advice`)
+// e no texto pra exibir: <Text style={styles.info}>{respDaApi?.slip?.advice}</Text>  --> obs: olhe a documentação
